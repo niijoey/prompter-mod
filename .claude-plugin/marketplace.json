@@ -1,0 +1,15 @@
+{
+  "name": "prompter",
+  "owner": { "name": "niijoey" },
+  "metadata": {
+    "description": "Prompter for Claude Code: turn rambling into the right terms and a clean brief for Claude."
+  },
+  "plugins": [
+    {
+      "name": "prompter",
+      "source": "./plugins/prompter",
+      "description": "Talk through what you want, get the right terms and a clean brief for Claude, with this repo's context filled in.",
+      "version": "0.2.1"
+    }
+  ]
+}
