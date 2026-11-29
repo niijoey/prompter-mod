@@ -32,7 +32,7 @@ Then start a new session and type `/yap`. The terminal and the desktop app share
 
 ### On Claude Code on the web
 
-Cloud sessions don't load the plugins from your account or your computer, and they don't show panes. Install Prompter from your cloud environment's setup script instead, as the [repo README](../../README.md) shows. Where there is no pane, Prompter puts the result in the chat. Say "go ahead" and Claude works from the brief.
+Cloud sessions load the plugins you've added to your claude.ai account, so once Prompter is on your account it is there in the cloud too. If you want a backup, add the setup script line from the [repo README](../../README.md) to your cloud environment. Cloud sessions don't show panes, so Prompter puts the result in the chat. Say "go ahead" and Claude works from the brief.
 
 Just trying it once in the terminal, without installing:
 
